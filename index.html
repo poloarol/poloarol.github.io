@@ -2,17 +2,22 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>Paul Wambo — Computational Scientist</title>
 
-    <meta
-        name="description"
-        content="Paul Wambo — computational scientist working across biology, genomics, machine learning and scientific software."
-    />
+    <meta name="description" content="Paul Wambo — computational scientist working across biology, genomics, machine learning and scientific software." />
+
+    <meta property="og:title" content="Paul Wambo — Computational Scientist" />
+    <meta property="og:description" content="Computational scientist working across biology, genomics, machine learning and scientific software." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://poloarol.github.io" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Paul Wambo — Computational Scientist" />
+    <meta name="twitter:description" content="Computational scientist working across biology, genomics, machine learning and scientific software." />
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧬</text></svg>" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,24 +32,35 @@
 
 <body>
 
-    <main class="page">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <nav class="site-nav">
+        <div class="nav-inner">
+            <span class="nav-name">Paul Wambo</span>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#work">Work</a>
+                <a href="#tools">Tools</a>
+                <a href="#approach">Approach</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page" id="main-content">
 
         <!-- HERO -->
-        <section class="hero section">
+        <section class="hero section" id="about">
 
             <div class="hero-visual">
                 <div class="visual-glow"></div>
-
-                <div class="visual-label">
-                    PAUL WAMBO
-                </div>
+                <img src="profile picture.png" alt="Paul Wambo" class="profile-img" />
+                <div class="visual-label">PAUL WAMBO</div>
             </div>
 
             <div class="hero-content">
 
-                <div class="eyebrow">
-                    ABOUT
-                </div>
+                <div class="eyebrow">ABOUT</div>
 
                 <h1>
                     A computational approach
@@ -75,7 +91,7 @@
                     tools that turn biological data into actionable knowledge.
                 </p>
 
-                <a href="https://github.com/poloarol" class="primary-button" target="_blank">
+                <a href="https://github.com/poloarol" class="primary-button" target="_blank" rel="noopener noreferrer">
                     Explore my projects
                     <span>↗</span>
                 </a>
@@ -91,69 +107,78 @@
         <!-- CAPABILITIES -->
         <section class="section" id="work">
 
-            <div class="eyebrow">
-                SELECTED WORK
-            </div>
+            <div class="eyebrow">SELECTED WORK</div>
 
-            <h2>
-                Research capabilities across complex biological systems.
-            </h2>
+            <h2>Research capabilities across complex biological systems.</h2>
 
             <div class="capability-grid">
 
                 <article class="capability-card">
                     <div class="card-number">01</div>
-
-                    <h3>
-                        Natural Product AI
-                    </h3>
-
-                    <p>
-                        Machine learning for biosynthetic gene-cluster
-                        annotation and natural product discovery.
-                    </p>
+                    <h3>Computational Biology</h3>
+                    <p class="card-statement">Investigating transcriptional states, chromatin accessibility, and gene expression across single-cell, spatial, and bulk modalities.</p>
+                    <div class="card-tags">
+                        <span>Single-cell</span><span>Spatial</span><span>Transcriptomics</span><span>RNA-seq</span><span>Methylation Arrays</span><span>Epigenomics</span><span>ChIP-seq</span>
+                    </div>
                 </article>
-
 
                 <article class="capability-card">
                     <div class="card-number">02</div>
-
-                    <h3>
-                        Spatial Transcriptomics
-                    </h3>
-
-                    <p>
-                        Developing tools to explore spatial organization,
-                        transcriptional states and cellular context.
-                    </p>
+                    <h3>Data Science and Machine Learning</h3>
+                    <p class="card-statement">Building machine learning models and computational approaches to uncover patterns in complex biological data — from molecular discovery to real-world evidence.</p>
+                    <div class="card-tags">
+                        <span>PyTorch</span><span>Generative AI</span><span>Federated Learning</span><span>Generative Modelling</span><span>Synthetic Data Generation</span>
+                        <span>Natural Product AI</span><span>Real-World Data</span>
+                    </div>
                 </article>
-
 
                 <article class="capability-card">
                     <div class="card-number">03</div>
-
-                    <h3>
-                        Generative Modelling
-                    </h3>
-
-                    <p>
-                        Developing computational models to understand,
-                        represent and generate biological systems.
-                    </p>
+                    <h3>Image Analysis</h3>
+                    <p class="card-statement">Extracting spatial and phenotypic information from multiplexed imaging data to map cellular organisation and tissue architecture.</p>
+                    <div class="card-tags">
+                        <span>Akoya PhenoCycler</span><span>Vizgen MERFISH</span><span>IF/IHC</span>
+                        <span>Microscopy</span><span>Immunofluorescence</span><span>Immunohistochemistry</span>
+                    </div>
                 </article>
-
 
                 <article class="capability-card">
                     <div class="card-number">04</div>
+                    <h3>Bioinformatics</h3>
+                    <p class="card-statement">Building the computational machinery that makes biological analysis reproducible, scalable, and deployable — from pipelines to cloud and HPC infrastructure.</p>
+                    <div class="card-tags">
+                        <span>Nextflow</span><span>High-Performance Computing (HPC)</span><span>Cloud</span>
+                        <span>Scalable Analysis</span><span>Reproducible</span><span>Pipeline Development</span>
+                    </div>
+                </article>
 
-                    <h3>
-                        Federated Learning for Biological Data
-                    </h3>
+            </div>
 
-                    <p>
-                        Distributed approaches for learning from sensitive
-                        biological datasets while preserving data locality.
-                    </p>
+        </section>
+
+
+        <div class="accent-bar"></div>
+
+
+        <!-- OPEN SOURCE TOOLS -->
+        <section class="section" id="tools">
+
+            <div class="eyebrow">OPEN SOURCE</div>
+
+            <h2>Tools I've built and shared.</h2>
+
+            <div class="tools-grid">
+
+                <article class="tool-card">
+                    <h3>Vizgen MERFISH Cell Segmentation Pipeline</h3>
+                    <p>A Snakemake-based pipeline for automated cell segmentation of Vizgen MERFISH spatial transcriptomics data.</p>
+                    <a href="https://github.com/poloarol/snakemake-vizgen-cell-segmentation" class="card-link" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+                </article>
+
+                <article class="tool-card">
+                    <h3>BioWorkbench</h3>
+                    <p>A computational workbench for biological data analysis, providing a unified interface for common bioinformatics workflows.</p>
+                    <a href="https://github.com/poloarol/BioWorkbench" class="card-link" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
                 </article>
 
             </div>
@@ -165,53 +190,35 @@
 
 
         <!-- PROCESS -->
-        <section class="section">
+        <section class="section" id="approach">
 
-            <div class="eyebrow">
-                APPROACH
-            </div>
+            <div class="eyebrow">APPROACH</div>
 
-            <h2>
-                How I approach biological problems.
-            </h2>
+            <h2>How I approach biological problems.</h2>
 
             <div class="process-grid">
 
                 <article class="process-card">
                     <span>01</span>
-
-                    <h3>
-                        Start with the biology
-                    </h3>
-
+                    <h3>Start with the biology</h3>
                     <p>
                         Understand the biological question, experimental
                         context and what the data can actually answer.
                     </p>
                 </article>
 
-
                 <article class="process-card">
                     <span>02</span>
-
-                    <h3>
-                        Build the computational layer
-                    </h3>
-
+                    <h3>Build the computational layer</h3>
                     <p>
                         Develop reproducible workflows, models and
                         infrastructure that make the analysis reliable.
                     </p>
                 </article>
 
-
                 <article class="process-card">
                     <span>03</span>
-
-                    <h3>
-                        Make it useful
-                    </h3>
-
+                    <h3>Make it useful</h3>
                     <p>
                         Translate complex analyses into interpretable
                         results, tools and scientific decisions.
@@ -227,25 +234,18 @@
 
 
         <!-- CONTACT -->
-        <section class="contact section">
+        <section class="contact section" id="contact">
 
-            <div class="eyebrow">
-                FOR PROJECT COLLABORATIONS
-            </div>
+            <div class="eyebrow">FOR PROJECT COLLABORATIONS</div>
 
-            <h2>
-                Let's build something interesting.
-            </h2>
+            <h2>Let's build something interesting.</h2>
 
             <p>
                 I am interested in collaborating on computational biology,
                 machine learning and biological data projects.
             </p>
 
-            <a
-                href="mailto:info@paulwambo.ca"
-                class="email-link"
-            >
+            <a href="mailto:info@paulwambo.ca" class="email-link">
                 info@paulwambo.ca
             </a>
 
@@ -261,7 +261,9 @@
                 </a>
 
                 <a
-                    href="#"
+                    href="https://www.linkedin.com/in/paul-wambo"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     aria-label="LinkedIn"
                 >
                     LI
@@ -272,6 +274,11 @@
         </section>
 
     </main>
+
+    <footer class="site-footer">
+        <span>© <span id="year"></span> Paul Wambo</span>
+        <span>Built with HTML, CSS & JS</span>
+    </footer>
 
     <script src="script.js"></script>
 
